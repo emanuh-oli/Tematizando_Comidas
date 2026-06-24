@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tematizando Comidas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+    <!--MENU-->
+    <nav class="menu">
+        <div class="logo">🍭Tematizando Comidas</div>
+
+        <div class="links">
+            <a href="#inicio">Início</a>
+            <a href="#cardapio">Cardápio</a> 
+            <a href="#promocoes">Promoções e Brindes</a> 
+            <a href="#diferenciais">Diferenciais</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#sobre">Sobre</a> 
+            <a href="#contato">Contato</a> 
+        </div>
+    </nav>
+
+    <!--BANNER-->
+    <section id="inicio" class="banner">
+        <div clas="banner-conteudo">
+            <h1>Nostalgia Em Cada Prato</h1>
+            <p>
+                Ingredientes selecionados artesanais, inclusão e muita infância em cada mordida.
+            </p>
+
+            <a href="#cardapio"class="btn">Ver Cardápio</a>
+        </div>
+    </section>
+
+    <!--Cardápio-->
+    <section id="cardapio" class="cardapio">
+
+        <h2>Nosso Cardápio</h2>
+
+        <div class="cards">
+            <div class="card">
+                 <img src="https://cdn.shopify.com/s/files/1/0596/3035/4493/files/krusty_krab_training_video_081_800x_30ec2692-e4ad-48dd-936c-813d6eef02d6_1024x1024.webp?v=1713981523">
+
+                 <h3>Hamburguer de Siri</h3>
+
+                 <p>
+                    Hamburguer de siri, queijo cheddar, alface, tomate
+                </p>
+
+                <span>R$ 25,35</span>
+
+                <button onclick="adicionarPedido('Hamburguer de Siri', 25.35)">
+                     Adicionar ao Pedido
+                </button>
+            </div>
+
+        <div class="cards">
+            <div class="card">
+                 <img src="https://i.pinimg.com/736x/32/d5/34/32d5342a74c254fb040ba5df16d72220.jpg">
+
+                 <h3>Pacote Biscoito Gatinho</h3>
+
+                 <p>
+                    Bolacha de maizena, creme de morango feito a mão, creme de baunilha feito a mão.
+                </p>
+
+                <span>R$ 10,50</span>
+
+                <button onclick="adicionarPedido('Biscoito Gatinho', 10.50)">
+                     Adicionar ao Pedido
+                </button>
+            </div>
+
+            <div class="cards">
+            <div class="card">
+                 <img src="https://ih1.redbubble.net/image.5753827841.6499/bg,f8f8f8-flat,750x,075,f-pad,750x1000,f8f8f8.jpg">
+
+                 <h3>Pacote Biscoito Scooby</h3>
+
+                 <p>
+                    Bolacha de maizena, chocolate feito a mão diretamente do cacau.
+                </p>
+
+                <span>R$ 10,50</span>
+
+                <button onclick="adicionarPedido('Biscoito Scooby', 10.50)">
+                     Adicionar ao Pedido
+                </button>
+
+            </div>
+
+            <div class="cards">
+            <div class="card">
+                 <img src="https://static.vecteezy.com/system/resources/thumbnails/076/612/383/small/four-steamed-dumplings-arranged-in-a-square-png.png">
+
+                 <h3>Dumpling</h3>
+
+                 <p>
+                    farinha de trigo e água quente, recheios naturais
+                </p>
+
+                <span>R$ 15,92</span>
+
+                <button onclick="adicionarPedido('Dumpling', 15.92)">
+                     Adicionar ao Pedido
+                </button>
+            </div>
+
+            <div class="cards">
+            <div class="card">
+                 <img src="https://static.vecteezy.com/system/resources/previews/067/145/074/non_2x/a-sandwich-with-ham-cheese-and-lettuce-png.png">
+
+                 <h3>Sanduiche de presunto</h3>
+
+                 <p>
+                    Pão artesanal, queijo, manteiga, presunto
+                </p>
+
+                <span>R$ 9,40</span>
+
+                <button onclick="adicionarPedido('Sanduiche de Presunto', 9.40)">
+                     Adicionar ao Pedido
+                </button>
+            </div>
+
+         </div>
+
+    </section>
+
+    <!-- CARRINHO -->
+<section class="carrinho">
+    <h2>Meu Pedido</h2>
+ 
+    <ul id="lista-pedidos"></ul>
+ 
+    <p class="total">
+        Total: R$ <span id="total">0,00</span>
+    </p>
+ 
+    <button onclick="finalizarPedido()">
+        Finalizar Pedido
+    </button>
+</section>
+
+    <!-- PROMOÇÕES-->
+     <section id="promocoes" class="promocoes">
+        
+        <h2>Promoção da Semana</h2>
+
+        <div class="promo-box">
+            <h3>Combo Chaves</h3>
+
+            <p>
+                Sanduiche de presunto + suco de limão com sabor de laranja + churros da dona Florindo
+            </p>
+
+            <h1>29,90</h1>
+        </div>
+
+     </section>
+
+
+<!-- DIFERENCIAIS -->
+<section id="diferenciais" class="diferenciais">
+ 
+    <h2>Por que escolher a Sabor Grill?</h2>
+ 
+    <div class="cards">
+ 
+        <div class="card">
+            <h3>🚲 Gostinho de infância </h3>
+            <p>
+                Sua infância de volta com um sabor.
+            </p>
+        </div>
+ 
+    </div>
+</section>
+
+     <!-- GALERIA -->
+<section id="galeria" class="galeria">
+ 
+    <h2>Galeria</h2>
+ 
+    <div class="fotos">
+        <img src="https://img.odcdn.com.br/wp-content/uploads/2026/02/hambrguer-de-siri-bob-esponja-scaled.jpg">
+        <img src="https://www.mediafire.com/convkey/4b84/ld6706144htp8046g.jpg">
+        <img src="https://static.wikia.nocookie.net/mundo-scoobydoo/images/0/0a/Biscoitos_scooby.jpg/revision/latest?cb=20170319020719&path-prefix=pt-br">
+        <img src="https://i.ytimg.com/vi/fosTFsQI0dM/hqdefault.jpg">
+    </div>
+ 
+</section>
+
+     <!--SOBRE-->
+     <section id="sobre" class="sobre">
+
+        <h2>Sobre Nós</h2>
+
+        <p>
+            O restaurante Tematizando Comidas surgiu com um sonho de experimentar comidas de desenhos animados da nossa infância.
+        </p>
+
+        <p>
+            Nosso compromisso é proporcionar uma experiência única de entrar no universo dos desenhos animados antigos, promovendo a Nostalgia para os nossos clientes
+        </p>
+     </section>
+
+     <!--AVALIAÇÕES-->
+      <section class="avaliacoes">
+        
+         <h2>O que os nossos clientes dizem</h2>
+
+         <div class="depoimentos">
+
+            <div class="depoimento">
+                ⭐​⭐​⭐​⭐​⭐​
+
+                <p>
+                    "Cara me deu uma nostalgia boa mn"
+                </p>
+            </div>
+
+              <div class="depoimento">
+                ⭐​⭐​⭐​⭐​⭐​
+
+                <p>
+                    "SLK mano me lembro de quando eu assistia bom dia e CIA dop SBT as 8h"
+                </p>
+            </div>
+
+             <div class="depoimento">
+                ⭐​⭐​⭐​⭐​⭐​
+
+                <p>
+                    "Vey além da nostalgia os lanches são MTO bom mn"
+                </p>
+            </div>
+         </div>
+
+         <!--CONTATO-->
+         <section id="contato" class="contato">
+
+        <h2>Entre em Contato</h2>
+
+        <form>
+            <input type="text"
+                placeholder="Seu nome"
+                required>
+             <input type="email"
+                placeholder="Seu e-mail"
+                required>
+
+            <textarea rows="5" 
+                      placeholder="Deixe sua mensagem"></textarea>
+            <button type="submit">
+                Enviar
+            </button>
+        </form>
+
+         </section>
+
+              <!--BOTÃO WHATSAPP-->
+
+<a href="https://wa.me/551199887765544"
+         class="whatsapp"
+         target="_blank">
+        
+         <i class="fa-brands fa-whatsapp"></i>
+</a>
+<div class="mapa">
+    <h3>📍 Nossa Localização</h3>
+ 
+    <iframe
+        src="https://www.google.com/maps?q=Rua%20das%20Del%C3%ADcias%2C%20123%20-%20S%C3%A3o%20Paulo&output=embed"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+
+         <!--RODAPÉ-->
+
+         <footer>
+            <h3>🍭 Tematizando Comidas</h3>
+
+            <p>🗺️​ Casa do Mickey Mouse, 123 - São Paulo</p>
+
+            <p>☎️​ (11)9988776-5544</p>
+
+            <p>⏳​ de Domingo a Domingo - 12h às 00h</p>
+
+            <p>© 2026 - Todos os direitos reservados</p>
+
+         </footer>
+
+</body>
+</html>
